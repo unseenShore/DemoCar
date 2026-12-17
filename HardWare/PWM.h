@@ -1,8 +1,19 @@
+/**
+ * @file    PWM.h
+ * @author  Wenqi Zhang
+ * @date    2026-12-17
+ * @brief   PWM输出模块头文件
+ */
+
+/* Define to prevent recursive inclusion */
 #ifndef __PWM_H
 #define __PWM_H
+
+/* Includes */
 #include "stm32f10x.h"
 
-void PWM_Init(uint16_t ARR, uint16_t PSC);
+/* PWM Export Functions */
+void PWM_Init(void);
 void PWM1_SetDutyCycle(double dutyCycle);
 void PWM2_SetDutyCycle(double dutyCycle);
 

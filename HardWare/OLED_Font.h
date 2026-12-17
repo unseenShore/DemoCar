@@ -1,5 +1,13 @@
+/**
+ * @file    OLED_Font.h
+ * @author  Jiang Xie
+ * @date    2026-12-17
+ * @brief   OLED字模库头文件
+ */
+
 #ifndef __OLED_FONT_H
 #define __OLED_FONT_H
+#include "stm32f10x.h"
 
 /*OLED字模库，宽8像素，高16像素*/
 const uint8_t OLED_F8x16[][16]=

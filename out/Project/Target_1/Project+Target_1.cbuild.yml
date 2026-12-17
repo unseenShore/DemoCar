@@ -233,17 +233,13 @@ build:
           category: header
         - file: ../../../HardWare/OLED_Font.h
           category: header
-        - file: ../../../HardWare/MotorL.c
-          category: sourceC
-        - file: ../../../HardWare/MotorL.h
-          category: header
-        - file: ../../../HardWare/MotorR.c
-          category: sourceC
-        - file: ../../../HardWare/MotorR.h
-          category: header
         - file: ../../../HardWare/PWM.c
           category: sourceC
         - file: ../../../HardWare/PWM.h
+          category: header
+        - file: ../../../HardWare/Motor.c
+          category: sourceC
+        - file: ../../../HardWare/Motor.h
           category: header
     - group: User
       files:

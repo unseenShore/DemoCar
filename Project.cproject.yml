@@ -120,12 +120,10 @@ project:
         - file: HardWare/OLED.c
         - file: HardWare/OLED.h
         - file: HardWare/OLED_Font.h
-        - file: HardWare/MotorL.c
-        - file: HardWare/MotorL.h
-        - file: HardWare/MotorR.c
-        - file: HardWare/MotorR.h
         - file: HardWare/PWM.c
         - file: HardWare/PWM.h
+        - file: HardWare/Motor.c
+        - file: HardWare/Motor.h
     - group: User
       files:
         - file: User/main.c

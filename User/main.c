@@ -1,9 +1,17 @@
+/**
+ * @file    main.c
+ * @author  Wenqi Zhang
+ * @date    2026-12-17
+ * @brief   主函数
+ */
+
+ /* Includes */
 #include "stm32f10x.h"                  // Device header
 #include "Delay.h"
 #include "OLED.h"
-#include "MotorL.h"
-#include "MotorR.h"
+#include "Motor.h"
 
+/* 全局变量 */
 int8_t velocity_L;
 int8_t velocity_R;
 

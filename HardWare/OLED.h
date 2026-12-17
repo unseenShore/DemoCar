@@ -1,7 +1,18 @@
+/**
+ * @file    OLED.h
+ * @author  Jiang Xie
+ * @date    2026-12-17
+ * @brief   OLED显示模块头文件
+ */
+
+ /* Define to prevent recursive inclusion */
 #ifndef __OLED_H
 #define __OLED_H
+
+/* Includes */
 #include "stm32f10x.h"
 
+/* OLED Export Functions */
 void OLED_Init(void);
 void OLED_Clear(void);
 void OLED_ShowChar(uint8_t Line, uint8_t Column, char Char);
