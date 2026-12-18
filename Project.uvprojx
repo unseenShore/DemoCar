@@ -670,26 +670,6 @@
           <GroupName>Hardware</GroupName>
           <Files>
             <File>
-              <FileName>LED.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\HardWare\LED.c</FilePath>
-            </File>
-            <File>
-              <FileName>LED.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\HardWare\LED.h</FilePath>
-            </File>
-            <File>
-              <FileName>Key.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\Hardware\Key.c</FilePath>
-            </File>
-            <File>
-              <FileName>Key.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\Hardware\Key.h</FilePath>
-            </File>
-            <File>
               <FileName>OLED.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\HardWare\OLED.c</FilePath>
@@ -715,14 +695,14 @@
               <FilePath>.\Hardware\PWM.h</FilePath>
             </File>
             <File>
-              <FileName>MotorL.c</FileName>
+              <FileName>Motor.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\HardWare\MotorL.c</FilePath>
+              <FilePath>.\HardWare\Motor.c</FilePath>
             </File>
             <File>
-              <FileName>MotorL.h</FileName>
+              <FileName>Motor.h</FileName>
               <FileType>5</FileType>
-              <FilePath>.\HardWare\MotorL.h</FilePath>
+              <FilePath>.\HardWare\Motor.h</FilePath>
             </File>
           </Files>
         </Group>

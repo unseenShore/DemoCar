@@ -1,5 +1,1 @@
-[0/1] Re-running CMake...
--- Configuring done (4.6s)
--- Generating done (0.4s)
--- Build files have been written to: D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/1
-[1/2] Generating D:/Files/WenqiZhang/TI/DemoCar/out/Project/Target_1/compile_commands.json
+ninja: no work to do.

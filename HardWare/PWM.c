@@ -10,6 +10,10 @@
 #include <stdint.h>
 #include "PWM.h"
 
+/* 宏定义 */
+#define PWM_ARR (uint16_t)(1000 - 1) //PWM自动重装寄存器ARR设置
+#define PWM_PSC (uint16_t)(72 - 1) //PWM预分频寄存器PSC设置
+
 /**
  * @brief  初始化PWM输出为1kHz, 50%占空比, 使能TIM2_CH1和TIM2_CH2输出
  * @param  ARR PWM自动重装寄存器, CNT从0计数到ARR-1
@@ -29,10 +33,9 @@ void PWM_Init(void){
     TIM_TimeBaseInitTypeDef TIM_TimeBaseInitStructure;
     //对结构体成员初始化
     TIM_TimeBaseStructInit(&TIM_TimeBaseInitStructure);
-
     TIM_TimeBaseInitStructure.TIM_CounterMode = TIM_CounterMode_Up; //计数器模式设置
-    TIM_TimeBaseInitStructure.TIM_Period = 1000 - 1; //计数周期ARR设置
-    TIM_TimeBaseInitStructure.TIM_Prescaler = 72 - 1; //预分频器PSC设置
+    TIM_TimeBaseInitStructure.TIM_Period = PWM_ARR; //计数周期ARR设置
+    TIM_TimeBaseInitStructure.TIM_Prescaler = PWM_PSC; //预分频器PSC设置
     TIM_TimeBaseInit(TIM2, &TIM_TimeBaseInitStructure);
 
     /* 输出比较单元初始化 */
@@ -42,7 +45,7 @@ void PWM_Init(void){
     TIM_OCInitStructure1.TIM_OCMode = TIM_OCMode_PWM1; //输出比较模式选择
     TIM_OCInitStructure1.TIM_OCPolarity = TIM_OCPolarity_High; //输出极性选择
     TIM_OCInitStructure1.TIM_OutputState = TIM_OutputState_Enable; //输出使能
-    TIM_OCInitStructure1.TIM_Pulse = 500; //捕获比较寄存器CCR1设置
+    TIM_OCInitStructure1.TIM_Pulse = (PWM_ARR+1) / 2; //捕获比较寄存器CCR1设置
     TIM_OC1Init(TIM2, &TIM_OCInitStructure1);
     //CH2初始化
     TIM_OCInitTypeDef TIM_OCInitStructure2;
@@ -50,7 +53,7 @@ void PWM_Init(void){
     TIM_OCInitStructure2.TIM_OCMode = TIM_OCMode_PWM1; //输出比较模式选择
     TIM_OCInitStructure2.TIM_OCPolarity = TIM_OCPolarity_High; //输出极性选择
     TIM_OCInitStructure2.TIM_OutputState = TIM_OutputState_Enable; //输出使能
-    TIM_OCInitStructure2.TIM_Pulse = 500; //捕获比较寄存器CCR2设置
+    TIM_OCInitStructure2.TIM_Pulse = (PWM_ARR+1) / 2; //捕获比较寄存器CCR2设置
     TIM_OC2Init(TIM2, &TIM_OCInitStructure2);
 
     /* GPIO输出初始化 */
@@ -83,7 +86,6 @@ void PWM1_SetDutyCycle(double dutyCycle){
     /* CCR = DutyCycel * ARR */
     uint16_t CCR1 = (uint16_t)(dutyCycle * 100);
     TIM_SetCompare1(TIM2, CCR1);
-
 }
 
 /**
@@ -104,5 +106,4 @@ void PWM2_SetDutyCycle(double dutyCycle){
     /* CCR = DutyCycel * ARR */
     uint16_t CCR2 = (uint16_t)(dutyCycle * 100);
     TIM_SetCompare2(TIM2, CCR2);
-
 }

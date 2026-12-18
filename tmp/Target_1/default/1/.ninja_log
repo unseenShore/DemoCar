@@ -38,3 +38,8 @@
 4	3096	8192085131110767	build.ninja	f60af1b250938afc
 3	5080	8192085131110767	build.ninja	f60af1b250938afc
 3	348	8192085138667011	D:/Files/WenqiZhang/TI/DemoCar/out/Project/Target_1/compile_commands.json	7beb5d0bded59103
+254	729	8192211658090604	CMakeFiles/Group_Hardware.dir/D_/Files/WenqiZhang/TI/DemoCar/HardWare/Motor.o	bbda0fba94c2a39e
+5	754	8192211655570785	CMakeFiles/Group_Hardware.dir/D_/Files/WenqiZhang/TI/DemoCar/HardWare/OLED.o	ac65eb8cff3816ef
+53	764	8192211656050222	CMakeFiles/Group_Hardware.dir/D_/Files/WenqiZhang/TI/DemoCar/HardWare/PWM.o	b6f109b25928b898
+346	774	8192211658974991	CMakeFiles/Group_User.dir/D_/Files/WenqiZhang/TI/DemoCar/User/main.o	3f899ae859a0dc09
+774	981	8192211663268431	D:/Files/WenqiZhang/TI/DemoCar/out/Project/Target_1/Project.axf	3d45652526230fa1

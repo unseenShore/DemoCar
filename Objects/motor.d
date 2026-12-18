@@ -1,4 +1,4 @@
-./objects/motor.o: Hardware\Motor.c Start\stm32f10x.h Start\core_cm3.h \
+./objects/motor.o: HardWare\Motor.c Start\stm32f10x.h Start\core_cm3.h \
   D:\Keil_v5\ARM\ARMCLANG\Bin\..\include\stdint.h \
   Start\system_stm32f10x.h User\stm32f10x_conf.h Library\stm32f10x_adc.h \
   Library\stm32f10x_bkp.h Library\stm32f10x_can.h \
@@ -11,4 +11,4 @@
   Library\stm32f10x_rcc.h Library\stm32f10x_rtc.h \
   Library\stm32f10x_sdio.h Library\stm32f10x_spi.h \
   Library\stm32f10x_tim.h Library\stm32f10x_usart.h \
-  Library\stm32f10x_wwdg.h Library\misc.h HardWare\PWM.h
+  Library\stm32f10x_wwdg.h Library\misc.h HardWare\PWM.h System\Delay.h

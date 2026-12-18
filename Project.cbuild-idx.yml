@@ -14,4 +14,4 @@ build-idx:
         info:
           - Project.cbuild-pack.yml - file is already up-to-date
           - Project+Target_1.cbuild-run.yml - file generated successfully
-          - Project+Target_1.cbuild.yml - file generated successfully
+          - Project+Target_1.cbuild.yml - file is already up-to-date

@@ -11,12 +11,13 @@
 
 /* Includes */
 #include "stm32f10x.h"
-#include "PWM.h"
 
 /* Motor Export Functions */
 void MotorL_Init(void);
 void MotorR_Init(void);
 void MotorL_SetVelocity(int8_t velocity);
 void MotorR_SetVelocity(int8_t velocity);
+void Motor_GoStraight(int16_t velocity);
+void Motor_Turn(int16_t turnDegree);
 
 #endif
