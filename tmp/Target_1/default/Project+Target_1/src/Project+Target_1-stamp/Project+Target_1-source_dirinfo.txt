@@ -4,6 +4,6 @@
 
 method=source_dir
 command=
-source_dir=D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1
+source_dir=D:/source/DemoCar/tmp/Target_1/default/Project+Target_1
 work_dir=
 

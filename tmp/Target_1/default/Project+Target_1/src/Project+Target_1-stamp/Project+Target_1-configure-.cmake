@@ -1,11 +1,11 @@
 
 cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
-set(command "C:/Users/zwq74/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.12/bin/cmake.exe;-G;Ninja;-S;D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1;-B;D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/1;-DSOLUTION_ROOT=D:/Files/WenqiZhang/TI/DemoCar;-DCMSIS_PACK_ROOT=C:/Users/zwq74/AppData/Local/Arm/Packs;-DCMSIS_COMPILER_ROOT=C:/Users/zwq74/.vscode/extensions/arm.cmsis-csolution-1.74.0-win32-x64/tools/cmsis-toolbox/etc")
+set(command "C:/Users/zwq74/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.12/bin/cmake.exe;-G;Ninja;-S;D:/source/DemoCar/tmp/Target_1/default/Project+Target_1;-B;D:/source/DemoCar/tmp/Target_1/default/1;-DSOLUTION_ROOT=D:/source/DemoCar;-DCMSIS_PACK_ROOT=C:/Users/zwq74/AppData/Local/Arm/Packs;-DCMSIS_COMPILER_ROOT=C:/Users/zwq74/.vscode/extensions/arm.cmsis-csolution-1.74.0-win32-x64/tools/cmsis-toolbox/etc")
 set(log_merged "")
 set(log_output_on_failure "ON")
-set(stdout_log "D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-out.log")
-set(stderr_log "D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-err.log")
+set(stdout_log "D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-out.log")
+set(stderr_log "D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-err.log")
 execute_process(
   COMMAND ${command}
   RESULT_VARIABLE result
@@ -31,7 +31,7 @@ if(result)
   if (${log_merged})
     set(msg "${msg}\nSee also\n  ${stderr_log}")
   else()
-    set(msg "${msg}\nSee also\n  D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-*.log")
+    set(msg "${msg}\nSee also\n  D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-*.log")
   endif()
   if (${log_output_on_failure})
     message(SEND_ERROR "${msg}")
@@ -50,7 +50,7 @@ if(result)
   endif()
 else()
   if(NOT "Ninja" MATCHES "Ninja")
-    set(msg "Project+Target_1 configure command succeeded.  See also D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-*.log")
+    set(msg "Project+Target_1 configure command succeeded.  See also D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-configure-*.log")
     message(STATUS "${msg}")
   endif()
 endif()

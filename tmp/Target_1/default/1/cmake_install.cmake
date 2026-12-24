@@ -1,4 +1,4 @@
-# Install script for directory: D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1
+# Install script for directory: D:/source/DemoCar/tmp/Target_1/default/Project+Target_1
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,7 +40,7 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/1/install_local_manifest.txt"
+  file(WRITE "D:/source/DemoCar/tmp/Target_1/default/1/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -56,6 +56,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/1/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "D:/source/DemoCar/tmp/Target_1/default/1/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

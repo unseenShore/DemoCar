@@ -1,5 +1,5 @@
 CompileFlags:
-  CompilationDatabase: d:\Files\WenqiZhang\TI\DemoCar\out\Project\Target_1
+  CompilationDatabase: d:\source\DemoCar\out\Project\Target_1
 
 ---
 If:
@@ -7,4 +7,4 @@ If:
 CompileFlags:
   Add:
     - -include
-    - d:\Files\WenqiZhang\TI\DemoCar\out\Project\Target_1\compile_macros_c.h
+    - d:\source\DemoCar\out\Project\Target_1\compile_macros_c.h

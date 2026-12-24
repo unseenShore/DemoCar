@@ -1,11 +1,11 @@
 
 cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
-set(command "C:/Users/zwq74/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.12/bin/cmake.exe;--build;D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/1;--target;database")
+set(command "C:/Users/zwq74/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.12/bin/cmake.exe;--build;D:/source/DemoCar/tmp/Target_1/default/1;--target;database")
 set(log_merged "")
 set(log_output_on_failure "ON")
-set(stdout_log "D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-out.log")
-set(stderr_log "D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-err.log")
+set(stdout_log "D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-out.log")
+set(stderr_log "D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-err.log")
 execute_process(
   COMMAND ${command}
   RESULT_VARIABLE result
@@ -31,7 +31,7 @@ if(result)
   if (${log_merged})
     set(msg "${msg}\nSee also\n  ${stderr_log}")
   else()
-    set(msg "${msg}\nSee also\n  D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-*.log")
+    set(msg "${msg}\nSee also\n  D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-*.log")
   endif()
   if (${log_output_on_failure})
     message(SEND_ERROR "${msg}")
@@ -50,7 +50,7 @@ if(result)
   endif()
 else()
   if(NOT "Ninja" MATCHES "Ninja")
-    set(msg "Project+Target_1 database command succeeded.  See also D:/Files/WenqiZhang/TI/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-*.log")
+    set(msg "Project+Target_1 database command succeeded.  See also D:/source/DemoCar/tmp/Target_1/default/Project+Target_1/src/Project+Target_1-stamp/Project+Target_1-database-*.log")
     message(STATUS "${msg}")
   endif()
 endif()
