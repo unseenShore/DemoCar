@@ -15,9 +15,9 @@
 /* Motor Export Functions */
 void MotorL_Init(void);
 void MotorR_Init(void);
-void MotorL_SetVelocity(int8_t velocity);
-void MotorR_SetVelocity(int8_t velocity);
+void MotorL_SetVelocity(int16_t velocity);
+void MotorR_SetVelocity(int16_t velocity);
 void Motor_GoStraight(int16_t velocity);
-void Motor_Turn(int16_t turnDegree);
+void Motor_Turn(double turnDegree, uint16_t velocity_L, uint16_t velocity_R, uint32_t ref_time);
 
 #endif

@@ -15,6 +15,8 @@
 /* PWM Export Functions */
 void PWM_Init(void);
 void PWM1_SetDutyCycle(double dutyCycle);
+double PWM1_GetDutyCycle(void);
 void PWM2_SetDutyCycle(double dutyCycle);
+double PWM2_GetDutyCycle(void);
 
 #endif
