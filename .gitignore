@@ -1,13 +1,33 @@
-# CMSIS-Toolbox / cbuild 生成目录
+# ===== CMSIS-Toolbox / cbuild 生成目录 =====
 /tmp/
 /out/
+# csolution/cbuild 生成的构建索引与 pack 解析快照
+/Project.cbuild-idx.yml
+/Project.cbuild-pack.yml
+# 记录本机工具/扩展路径（含用户名），因机器而异
+/.cmsis/tools-environment.yml
+# csolution 从 pack 自动生成的调试寄存器配置文件
+/.cmsis/*.dbgconf
+/.cmsis/*.dbgconf.base@*
 
-# Keil MDK 生成目录
+# ===== Keil MDK 编译产物 =====
 /Objects/
 /Listings/
-/DebugConfig/
 /RTE/
-
-# 用户/IDE 本地文件
-*.uvguix.*
+# Event Recorder 自动生成的描述文件
+/EventRecorderStub.scvd
 *.scvd.bak
+
+# ===== Keil MDK 个人配置 =====
+/DebugConfig/
+# uVision 界面布局文件（文件名含计算机用户名，如 project.uvguix.zwq74）
+*.uvguix.*
+
+# ===== 转换/构建日志 =====
+*.log
+
+# ===== 通用个人/IDE 本地文件 =====
+*.user
+*.ide
+*.local
+

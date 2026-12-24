@@ -1,10 +1,10 @@
+# clangd 配置（CMSIS-Toolbox / armclang 工程）
+# 注意：保持单个 YAML 文档，避免编辑/保存过程中文件暂时不完整时
+# clangd 报 "Config should be a dictionary" 并触发语言服务器重启。
 CompileFlags:
-  CompilationDatabase: d:\source\DemoCar\out\Project\Target_1
-
----
-If:
-  PathMatch: .*\.(c|C|h)$
-CompileFlags:
+  # cbuild 生成的编译数据库目录
+  CompilationDatabase: d:/source/DemoCar/out/Project/Target_1
+  # 强制包含 armclang 预定义宏头文件（clangd 无法从 armclang 读取内建宏）
   Add:
     - -include
-    - d:\source\DemoCar\out\Project\Target_1\compile_macros_c.h
+    - d:/source/DemoCar/out/Project/Target_1/compile_macros_c.h
