@@ -30,4 +30,5 @@
 *.user
 *.ide
 *.local
-*.clangd
+# clangd 语言服务器配置（文件名本身以点开头，写成 *.clangd 匹配不到）
+.clangd
