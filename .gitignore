@@ -30,4 +30,4 @@
 *.user
 *.ide
 *.local
-
+.clangd
